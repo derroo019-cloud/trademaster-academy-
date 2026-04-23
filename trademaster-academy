@@ -1,0 +1,30 @@
+import React from 'react';
+
+export default function App(){
+ return (
+  <div className='min-h-screen bg-slate-950 text-white font-sans p-6'>
+   <div className='max-w-5xl mx-auto space-y-8'>
+    <header className='bg-white/10 rounded-3xl p-8'>
+      <h1 className='text-5xl font-bold'>TradeMaster Academy</h1>
+      <p className='mt-3 text-slate-300 text-lg'>Learn Trading Step-by-Step and Build Real Skills</p>
+      <div className='mt-6 bg-emerald-400 text-black rounded-2xl p-6'>
+        <h2 className='text-2xl font-bold'>Enroll Today - KSH 1000</h2>
+        <p className='mt-2'>Pay via M-Pesa: 0700324470</p>
+        <p>WhatsApp Confirmation: 0700324470</p>
+      </div>
+    </header>
+    <section className='grid md:grid-cols-3 gap-6'>
+      <div className='bg-white/10 p-6 rounded-2xl'><h3 className='text-xl font-bold'>Beginner Course</h3><p className='mt-2 text-slate-300'>Charts, candlesticks, basics.</p></div>
+      <div className='bg-white/10 p-6 rounded-2xl'><h3 className='text-xl font-bold'>Strategies</h3><p className='mt-2 text-slate-300'>Entries, exits, setups.</p></div>
+      <div className='bg-white/10 p-6 rounded-2xl'><h3 className='text-xl font-bold'>Psychology</h3><p className='mt-2 text-slate-300'>Discipline and consistency.</p></div>
+    </section>
+    <section className='bg-white/10 rounded-3xl p-8'>
+      <h2 className='text-3xl font-bold'>Student Reviews</h2>
+      <p className='mt-3'>★★★★★ Great platform to learn trading. - James K.</p>
+      <p>★★★★★ Clear lessons and strong support. - Amina T.</p>
+    </section>
+   </div>
+  </div>
+ )
+}
+ 
